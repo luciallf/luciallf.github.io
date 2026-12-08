@@ -1,0 +1,57 @@
+:root {
+  --ink: #1B2A41;
+  --teal: #0F766E;
+  --coral: #E4572E;
+  --bg: #FFFFFF;
+  --bg-soft: #F5F7FA;
+  --muted: #5B6575;
+  --line: #E3E7ED;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  font-feature-settings: "tnum";
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+}
+h1, h2, h3, .num { font-family: "Space Grotesk", "Inter", sans-serif; }
+a { color: var(--teal); }
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+
+header { padding: 20px 0; border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; justify-content: space-between; align-items: center; }
+header .name { font-family: "Space Grotesk", sans-serif; font-weight: 700; }
+nav a { margin-left: 20px; text-decoration: none; color: var(--ink); font-weight: 600; }
+nav a:hover { color: var(--teal); }
+
+.hero { padding: 72px 0 48px; }
+.hero h1 { font-size: 2.6rem; line-height: 1.15; margin: 0 0 16px; max-width: 760px; }
+.hero p { font-size: 1.15rem; color: var(--muted); max-width: 640px; margin: 0; }
+
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 8px 0 56px; }
+.stat { background: var(--bg-soft); border-radius: 12px; padding: 20px; }
+.stat .num { font-size: 2.2rem; font-weight: 700; }
+.stat .num.key { color: var(--coral); }
+.stat p { margin: 4px 0 0; color: var(--muted); font-size: 0.95rem; }
+
+section h2 { font-size: 1.6rem; margin: 0 0 20px; }
+.projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; padding-bottom: 64px; }
+.card { border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; }
+.card h3 { margin: 8px 0; font-size: 1.15rem; }
+.card p { margin: 0 0 12px; color: var(--muted); font-size: 0.95rem; flex: 1; }
+.tag { display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 2px 10px; border-radius: 999px; background: var(--bg-soft); color: var(--ink); margin-right: 6px; }
+.tag.ai { background: #E6F2F1; color: var(--teal); }
+.status { font-size: 0.8rem; color: var(--muted); }
+
+.about { background: var(--ink); color: #fff; padding: 56px 0; }
+.about a { color: #7FD1C7; }
+.about p { max-width: 680px; }
+footer { padding: 24px 0; color: var(--muted); font-size: 0.85rem; }
+
+@media (max-width: 640px) {
+  .hero h1 { font-size: 2rem; }
+  .stats { grid-template-columns: 1fr; }
+  nav a { margin-left: 12px; }
+}
